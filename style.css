@@ -1,0 +1,113 @@
+/* style.css */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+form {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 350px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #555;
+}
+
+input[type="text"],
+select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+select:focus {
+  border-color: #007bff;
+}
+
+input[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+input[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
+/* Login page specific styles */
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 24px;
+  box-sizing: border-box;
+  background: linear-gradient(180deg, #eef2f7 0%, #f4f6f9 100%);
+}
+
+.login-form {
+  width: 360px;
+  background: #fff;
+  padding: 28px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(16, 40, 70, 0.08);
+}
+
+.login-form h2 {
+  margin: 0 0 18px 0;
+  text-align: left;
+  color: #222;
+}
+
+.login-error {
+  background: #fff4f4;
+  color: #8b1c1c;
+  border: 1px solid #f1c0c0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+/* Small tweaks for inputs on login page (already mostly covered above) */
+.login-form input[type="text"],
+.login-form input[type="password"] {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d9dfe8;
+  margin-bottom: 14px;
+}
+
+.login-form .btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+}
